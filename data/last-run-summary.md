@@ -1,3 +1,3 @@
-# India Directory -- daily check, 2026-12-18T09:16:59.578826+00:00Z
+# India Directory -- daily check, 2026-12-19T08:58:06.116771+00:00Z
 
 - MLA/MP check skipped today (runs weekly, on Sundays UTC). Set FORCE_MLA_CHECK=true to run it on demand.
